@@ -1,5 +1,24 @@
 # Adding a monthly report
 
+## One command
+
+```bash
+npm run publish-report -- 2026-12 --dry-run   # check everything, build the PDF and the site
+npm run publish-report -- 2026-12             # …then commit, push to main and wait until it's live
+```
+
+`publish-report` checks `content/reports/YYYY-MM.json` (slug, unique issue number, sources),
+builds the PDF edition from `content/issues/YYYY-MM.mjs` and refuses anything under 35 pages,
+runs `next build`, commits just that issue's files, pushes to `main` (Vercel deploys production
+from it) and polls the live `/reports/YYYY-MM` page and PDF until both are up. Flags:
+`--skip-pdf`, `--skip-build`, `--no-verify`. `FF_SITE_URL` overrides the site it checks.
+
+In Claude Code, **`/publish-report December`** does the whole month: researches it, writes both
+files from the previous issue, builds and visually checks the PDF, then runs the command above
+(see `.claude/skills/publish-report/SKILL.md`).
+
+The rest of this page explains the two content files.
+
 The homepage feature, the archive, the ticker and the dashboard all read from **one JSON file per
 month**. To publish a new issue you do two things — no code changes.
 

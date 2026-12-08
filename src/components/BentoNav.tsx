@@ -40,7 +40,7 @@ export default function BentoNav() {
       </TiltCard>
 
       <TiltCard>
-        <Link href="/#markets" className={card + " hover:border-violet/25"}>
+        <Link href="/markets" className={card + " hover:border-violet/25"}>
           <div className="flex items-center justify-between">
             <span className="chip"><CandlestickChart size={12} /> Market Pulse</span>
             <ArrowUpRight size={16} className="text-muted2 transition-colors group-hover:text-violet" />

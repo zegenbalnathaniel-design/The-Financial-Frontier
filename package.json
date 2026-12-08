@@ -8,6 +8,7 @@
     "start": "next start",
     "lint": "next lint",
     "pdfs": "node scripts/build-report-pdfs.mjs",
+    "publish-report": "node scripts/publish-report.mjs",
     "history-seed": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/build-history-seed.mts"
   },
   "dependencies": {

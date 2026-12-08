@@ -85,9 +85,11 @@ shared, and WebGL only renders while on screen. The daily cron (`/api/refresh`) 
 
 ## Adding a monthly report
 
-See **ADDING-A-REPORT.md**. Short version: drop the PDF in `public/reports/`, copy
-`content/reports/2026-06.json` to a new `YYYY-MM.json`, edit the fields (**change the `slug`!**).
-The homepage, ticker, archive and dashboard update themselves. Duplicate slugs are ignored
+Write `content/reports/YYYY-MM.json` and `content/issues/YYYY-MM.mjs` (copy last month's), then
+`npm run publish-report -- YYYY-MM` — it validates, builds the 35+ page PDF and the site, pushes
+to `main` and waits until the issue is live. In Claude Code, `/publish-report <month>` does the
+research and writing too. Details in **ADDING-A-REPORT.md**. The homepage, ticker, archive,
+markets page and dashboard update themselves. Duplicate slugs are ignored
 automatically, so a stray copy can't break the build.
 
 ## Structure

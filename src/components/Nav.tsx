@@ -8,6 +8,7 @@ import { OPEN_PALETTE_EVENT } from "@/components/CommandPalette";
 
 const links = [
   { href: "/reports", label: "Reports" },
+  { href: "/markets", label: "Markets" },
   { href: "/dashboard", label: "Dashboard" },
   { href: "/data", label: "Explore" },
   { href: "/learn", label: "Learn" },

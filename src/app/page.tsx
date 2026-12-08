@@ -50,6 +50,9 @@ export default function HomePage() {
           </p>
         </Reveal>
         <div className="mt-10"><MarketPulse /></div>
+        <div className="mt-6 flex justify-end">
+          <Link href="/markets" className="btn-ghost">Sectors, every stock &amp; world markets <ArrowRight size={15} /></Link>
+        </div>
       </section>
 
       <section className="shell py-20">
