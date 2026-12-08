@@ -1,0 +1,313 @@
+{
+  "slug": "2026-11",
+  "issueNumber": 6,
+  "month": "November 2026",
+  "publishedAt": "2026-12-08",
+  "title": "The Great Unwind",
+  "standfirst": "Oil fell 19%, bitcoin about a quarter and gold a third month running. A Democratic midterm sweep sparked a $2 trillion tech rout, Nvidia lost and regained its founder in eleven days, US growth was revised up to 4.3% — and the UK, Australia and Korea raised rates.",
+  "pdf": {"screen":"/reports/the-financial-frontier-issue-06-screen.pdf"},
+  "pageCount": 37,
+  "tags": [
+    "Midterm Shock",
+    "Oil –19%",
+    "Nvidia's 11 Days",
+    "Rate Hikes",
+    "US GDP 4.3%"
+  ],
+  "editorsNote": "For most of 2026 a handful of bets carried the markets — expensive oil, AI and bitcoin as digital gold. In November all three unwound at once, while central banks kept raising the price of money.",
+  "indicators": [
+    {
+      "label": "US Q3 GDP (revised)",
+      "value": "4.3%",
+      "note": "Second estimate, 25 Nov (was 3.4%)",
+      "tone": "up"
+    },
+    {
+      "label": "Brent crude, November",
+      "value": "–19%",
+      "note": "First monthly fall since June; ~$91 on 1 Dec",
+      "tone": "gold"
+    },
+    {
+      "label": "S&P 500, November",
+      "value": "–3.1%",
+      "note": "Worst November since 2008",
+      "tone": "down"
+    },
+    {
+      "label": "Fed funds target",
+      "value": "3.75–4.00%",
+      "note": "No Nov meeting; decision 9 Dec",
+      "tone": "blue"
+    },
+    {
+      "label": "US payrolls, November",
+      "value": "–6k",
+      "note": "Unemployment 4.0%; released 4 Dec",
+      "tone": "down"
+    },
+    {
+      "label": "US CPI, October",
+      "value": "+0.4% m/m",
+      "note": "Core +0.3%; no annual rate published",
+      "tone": "gold"
+    },
+    {
+      "label": "Euro-area inflation",
+      "value": "3.7%",
+      "note": "November flash, from 4.0%",
+      "tone": "gold"
+    },
+    {
+      "label": "Bank of England",
+      "value": "4.00%",
+      "note": "+25bp, 5 Nov (8–1)",
+      "tone": "blue"
+    },
+    {
+      "label": "RBA cash rate",
+      "value": "4.85%",
+      "note": "+25bp, 3 Nov — highest since 2008",
+      "tone": "blue"
+    },
+    {
+      "label": "India GDP, Jul–Sep",
+      "value": "7.9%",
+      "note": "y/y; CPI 6.09% in October",
+      "tone": "up"
+    },
+    {
+      "label": "Bitcoin, November",
+      "value": "–21 to –26%",
+      "note": "Worst month since June 2022",
+      "tone": "down"
+    },
+    {
+      "label": "Gold, November",
+      "value": "–6.3%",
+      "note": "Third straight monthly loss",
+      "tone": "down"
+    }
+  ],
+  "highlights": [
+    {
+      "tag": "Markets",
+      "title": "Midterm whiplash",
+      "blurb": "Democrats won both houses on 3 November. Stocks rallied on the 4th, then the S&P 500 fell 4.4% on the 5th as investors feared curbs on data centres — a ~$2 trillion tech rout."
+    },
+    {
+      "tag": "Company",
+      "title": "Nvidia's eleven days",
+      "blurb": "Jensen Huang resigned on 12 November, Nvidia reported $115.8bn of revenue on the 17th, and the board reinstated him on the 23rd — sending shares up 31.5%, a record one-day gain in value."
+    },
+    {
+      "tag": "Energy",
+      "title": "The barrels come back",
+      "blurb": "Gulf exports recovered to about 12.5 million barrels a day and Libya's Sharara line reopened. Brent fell about 19% — its first monthly drop since June — despite continued attacks near Hormuz."
+    },
+    {
+      "tag": "US",
+      "title": "Not 3.4% — 4.3%",
+      "blurb": "Third-quarter growth was revised up by 0.9 points. But November payrolls fell by 6,000, and the Fed meets on 8–9 December with a hike widely expected."
+    },
+    {
+      "tag": "Central banks",
+      "title": "Three hikes and a surprise cut",
+      "blurb": "The Bank of England (4.00%), RBA (4.85%) and Bank of Korea (3.25%) all hiked; Banxico cut to 6.25% on a 3–2 vote. India followed with a 50bp hike to 6.00% on 4 December."
+    },
+    {
+      "tag": "Europe",
+      "title": "Inflation turns, a successor is named",
+      "blurb": "Euro-area inflation eased to 3.7% in November's flash estimate, and leaders nominated Spain's Pablo Hernández de Cos to succeed Christine Lagarde in February."
+    }
+  ],
+  "charts": {
+    "growthForecast": [
+      {
+        "name": "US Q3 (ann.)",
+        "value": 4.3
+      },
+      {
+        "name": "India Jul–Sep",
+        "value": 7.9
+      },
+      {
+        "name": "China Q3",
+        "value": 4.5
+      },
+      {
+        "name": "Japan Q3 (ann.)",
+        "value": -0.1
+      }
+    ],
+    "growthVsInflation": [
+      {
+        "name": "US Q3 GDP",
+        "value": 4.3,
+        "note": "revised, annualised"
+      },
+      {
+        "name": "Euro infl.",
+        "value": 3.7,
+        "note": "November flash"
+      },
+      {
+        "name": "UK CPI",
+        "value": 3.6,
+        "note": "October"
+      },
+      {
+        "name": "India CPI",
+        "value": 6.09,
+        "note": "October"
+      }
+    ],
+    "activityTitle": "Market returns, November (%)",
+    "activityBaseline": 0,
+    "activityIndex": [
+      {
+        "name": "Dow",
+        "value": -1.7
+      },
+      {
+        "name": "S&P 500",
+        "value": -3.1
+      },
+      {
+        "name": "Gold",
+        "value": -6.3
+      },
+      {
+        "name": "Brent",
+        "value": -19.0
+      },
+      {
+        "name": "Bitcoin",
+        "value": -23.0
+      }
+    ],
+    "policy": {
+      "tightening": [
+        "Bank of England (+25bp to 4.00%)",
+        "Reserve Bank of Australia (+25bp to 4.85%)",
+        "Bank of Korea (+25bp to 3.25%)"
+      ],
+      "easing": [
+        "Banxico (–25bp to 6.25%, 3–2)"
+      ],
+      "holding": [
+        "Banco Central do Brasil (13.75%)",
+        "SA Reserve Bank (7.25%, 4–3)",
+        "Federal Reserve (no meeting; 3.75–4.00%)"
+      ]
+    }
+  },
+  "countrySnapshot": {
+    "US": {
+      "growth": 2.3,
+      "rate": 3.875
+    },
+    "GB": {
+      "inflation": 3.6,
+      "rate": 4.0
+    },
+    "JP": {
+      "rate": 1.25
+    },
+    "IN": {
+      "growth": 7.9,
+      "inflation": 6.09,
+      "rate": 5.5
+    },
+    "CN": {
+      "growth": 4.5,
+      "inflation": 0.7
+    },
+    "DE": {
+      "inflation": 3.7,
+      "rate": 2.5
+    },
+    "FR": {
+      "inflation": 3.7,
+      "rate": 2.5
+    },
+    "IT": {
+      "inflation": 3.7,
+      "rate": 2.5
+    },
+    "ES": {
+      "inflation": 3.7,
+      "rate": 2.5
+    },
+    "AU": {
+      "rate": 4.85
+    },
+    "KR": {
+      "rate": 3.25
+    },
+    "BR": {
+      "rate": 13.75
+    },
+    "MX": {
+      "inflation": 3.75,
+      "rate": 6.25
+    },
+    "ZA": {
+      "inflation": 5.2,
+      "rate": 7.25
+    },
+    "NG": {
+      "inflation": 14.06
+    }
+  },
+  "sources": [
+    {
+      "name": "BEA — GDP second estimate, Q3 2026",
+      "url": "https://bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026"
+    },
+    {
+      "name": "BLS — The Employment Situation, October 2026",
+      "url": "https://www.bls.gov/news.release/archives/empsit_11062026.pdf"
+    },
+    {
+      "name": "Fox Business — US economy shed 6,000 jobs in November",
+      "url": "https://www.foxbusiness.com/economy/us-jobs-report-november-2026"
+    },
+    {
+      "name": "CNBC — Stocks rally as Trump accepts Democratic midterm sweep",
+      "url": "https://www.cnbc.com/2026/11/04/stock-market-rally-trump-midterms.html"
+    },
+    {
+      "name": "NPR/GPB — Fears of an AI crackdown spark $2 trillion tech rout",
+      "url": "https://www.gpb.org/news/2026/11/05/fears-about-ai-crackdown-after-midterms-sparks-2-trillion-rout-in-tech-stocks"
+    },
+    {
+      "name": "CNBC — Jensen Huang reinstated as Nvidia CEO",
+      "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html"
+    },
+    {
+      "name": "Nation Thailand — Brent falls nearly 19% in November",
+      "url": "https://www.nationthailand.com/news/world/40074120"
+    },
+    {
+      "name": "ONS — Consumer price inflation, October 2026",
+      "url": "https://ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/october2026"
+    },
+    {
+      "name": "RBA — Statement on Monetary Policy, November 2026",
+      "url": "https://www.rba.gov.au/publications/smp/2026/nov/overview.html"
+    },
+    {
+      "name": "Euronews — Eurozone picks nominees to replace Lagarde",
+      "url": "https://www.euronews.com/2026/11/03/who-will-replace-lagarde-eurozone-picks-nominees-as-race-for-ecb-top-job-begins"
+    },
+    {
+      "name": "RBI — Monetary policy statement, 4 December 2026",
+      "url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116"
+    },
+    {
+      "name": "Carbon Brief — COP31 key outcomes",
+      "url": "https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya-"
+    }
+  ]
+}
